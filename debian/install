@@ -4,3 +4,4 @@ sddm/*    etc/sddm
 xdg  	etc
 breeze	usr/share/sddm/themes
 basalt usr/share/sddm/themes
+icons usr/share
