@@ -1,3 +1,9 @@
+basalt-default-settings (2.4) trixie; urgency=medium
+
+  * Use the Basalt icon theme in system-wide KDE defaults.
+
+ -- Basalt Linux  Wed, 23 Dec 2026 20:06:00 +0500
+
 basalt-default-settings (2.3) trixie; urgency=medium
 
   * Use the Basalt icon theme instead of Papirus.

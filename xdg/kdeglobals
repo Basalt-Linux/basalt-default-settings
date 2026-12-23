@@ -7,4 +7,4 @@ LookAndFeelPackage=org.basalt.desktop
 widgetStyle=breeze
 
 [Icons]
-Theme=Papirus
+Theme=Basalt
