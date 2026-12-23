@@ -1,0 +1,10 @@
+[SddmGreeterTheme]
+Name=Basalt
+Description=Basalt Linux light login theme
+Author=Basalt Linux
+Copyright=2026 Basalt Linux
+License=GPL-3+
+Type=sddm-theme
+Version=1.0
+MainScript=Main.qml
+ConfigFile=theme.conf

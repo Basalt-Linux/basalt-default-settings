@@ -1,0 +1,14 @@
+Source: basalt-default-settings
+Section: kde
+Priority: optional
+Maintainer: Basalt Linux
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Homepage: https://gitlab.com/basalt-linux
+
+Package: basalt-default-settings
+Architecture: all
+Depends: ${misc:Depends}, basalt-kde-theme, basalt-artwork, sddm, papirus-icon-theme, breeze-cursor-theme
+Description: Default settings for Basalt Linux KDE edition
+ Default KDE settings, panel layout, SDDM login theme,
+ distribution logo and About information for Basalt Linux.

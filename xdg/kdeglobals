@@ -1,0 +1,10 @@
+[General]
+ColorScheme=BasaltLight
+widgetStyle=Breeze
+
+[KDE]
+LookAndFeelPackage=org.basalt.desktop
+widgetStyle=breeze
+
+[Icons]
+Theme=Papirus

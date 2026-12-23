@@ -1,0 +1,5 @@
+skel etc
+xdg etc
+sddm/basalt usr/share/sddm/themes
+sddm-conf/basalt.conf etc/sddm.conf.d
+icons usr/share

@@ -1,0 +1,16 @@
+[General]
+ColorScheme=BasaltLight
+Name=BasaltLight
+widgetStyle=Breeze
+XftAntialias=true
+XftHintStyle=hintslight
+XftSubPixel=rgb
+
+[KDE]
+ColorScheme=BasaltLight
+LookAndFeelPackage=org.basalt.desktop
+contrast=4
+widgetStyle=breeze
+
+[Icons]
+Theme=Papirus
