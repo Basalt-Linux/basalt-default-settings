@@ -1,0 +1,11 @@
+#!/bin/sh -e
+
+if [ "$1" = "configure" ] || [ "$1" = "abort-upgrade" ] || [ "$1" = "abort-remove" ] ; then
+
+    if [ ! -e /etc/sddm/wayland-session ]; then
+    	cp /usr/share/basalt-default-settings/sddm/wayland-session /etc/sddm/wayland-session
+    fi
+fi
+    mkdir -p /etc/sddm.conf.d
+    printf "[Theme]\nCurrent=basalt\n" > /etc/sddm.conf.d/basalt.conf
+#DEBHELPER#

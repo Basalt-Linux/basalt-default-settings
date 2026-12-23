@@ -1,0 +1,30 @@
+#!/bin/bash
+
+#DEBHELPER#
+
+# postrm script for basalt-default-settings
+
+#set -e
+
+case "$1" in
+  purge|remove) dpkg-divert --quiet                                               \
+                               --remove                                                 \
+                               --package basalt-default-settings            \
+                               --rename                              \
+                               --divert /etc/xdg/kcm-about-distrorc.dpkg-distrib \
+								/etc/xdg/kcm-about-distrorc
+								
+				dpkg-divert --quiet                                               \
+                               --remove                                                 \
+                               --package basalt-default-settings            \
+                               --rename                              \
+                               --divert /var/lib/dpkg-diverts-basalt/etc/sddm/wayland-session \
+								/etc/sddm/wayland-session
+								
+                   ;;
+
+                *) :
+                   ;;
+esac 
+
+exit 0

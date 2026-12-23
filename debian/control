@@ -8,7 +8,7 @@ Homepage: https://gitlab.com/basalt-linux
 
 Package: basalt-default-settings
 Architecture: all
-Depends: ${misc:Depends}, basalt-kde-theme, basalt-artwork, sddm, papirus-icon-theme, breeze-cursor-theme
+Depends: ${misc:Depends}, sddm-theme-breeze, basalt-kde-theme, basalt-artwork, sddm, papirus-icon-theme, breeze-cursor-theme
 Description: Default settings for Basalt Linux KDE edition
  Default KDE settings, panel layout, SDDM login theme,
  distribution logo and About information for Basalt Linux.
