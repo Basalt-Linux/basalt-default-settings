@@ -14,8 +14,8 @@ plugin=org.kde.plasma.folder
 wallpaperplugin=org.kde.image
 
 [Containments][1][Wallpaper][org.kde.image][General]
-Image=/usr/share/backgrounds/basalt-light-1.jpg
-PreviewImage=/usr/share/backgrounds/basalt-light-1.jpg
+Image=file:///usr/share/wallpapers/BasaltLight1/contents/images/2048x1152.jpg
+PreviewImage=file:///usr/share/wallpapers/BasaltLight1/contents/images/2048x1152.jpg
 
 [Containments][2]
 activityId=
