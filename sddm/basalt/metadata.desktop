@@ -1,10 +1,12 @@
 [SddmGreeterTheme]
-Name=Basalt
-Description=Basalt Linux light login theme
-Author=Basalt Linux
-Copyright=2026 Basalt Linux
-License=GPL-3+
+Name=Pixie SDDM
+Description=A clean, modern, and minimal SDDM theme inspired by Google Pixel UI and Material Design 3.
+Author=xCaptaiN09
+Copyright=(c) 2026 xCaptaiN09
+License=MIT
 Type=sddm-theme
-Version=1.0
+Version=3.0
 MainScript=Main.qml
-ConfigFile=theme.conf
+Screenshot=screenshot.png
+QtVersion=6
+X-SDDM-Theme-InterfaceVersion=2
