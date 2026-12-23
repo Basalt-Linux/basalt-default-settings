@@ -7,5 +7,6 @@ if [ "$1" = "configure" ] || [ "$1" = "abort-upgrade" ] || [ "$1" = "abort-remov
     fi
 fi
     mkdir -p /etc/sddm.conf.d
-    printf "[Theme]\nCurrent=basalt\n" > /etc/sddm.conf.d/basalt.conf
+    printf "[General]\nInputMethod=\n\n[Theme]\nCurrent=basalt\n" > /etc/sddm.conf.d/zz-basalt.conf
+    rm -f /etc/sddm.conf.d/basalt.conf
 #DEBHELPER#
